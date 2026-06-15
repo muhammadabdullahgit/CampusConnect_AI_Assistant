@@ -1,0 +1,13 @@
+gradio
+openai
+opencv-python
+Pillow
+openai-whisper
+SpeechRecognition
+PyAudio
+sounddevice
+soundfile
+pydub
+numpy
+requests
+python-dotenv
